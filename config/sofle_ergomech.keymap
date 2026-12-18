@@ -67,11 +67,11 @@
         game_layer {
             label = "Game";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp G       &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &kp B       &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &none   &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
+&trans   &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&kp TAB  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans   &trans  &trans  &trans  &trans  &kp G       &trans  &trans  &trans  &trans  &trans  &trans
+&trans   &trans  &trans  &trans  &trans  &kp B       &trans  &trans  &trans  &trans  &trans  &trans
+&trans   &none   &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
                                                   &trans  &trans  &trans  &trans  &trans
             >;
         };
